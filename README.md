@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Mohammad Ashif 👋
+**Frontend Engineer | React · Redux · Next.js**
 
-<!--
-**mohd-ashif-dev/mohd-ashif-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 New Delhi, India · ✉️ mohammadasif948@gmail.com · 🔗 linkedin.com/in/mohd-ashif-783567151
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About
+Frontend developer with 5+ years building responsive, accessible, and high-performance web apps. I focus on React, Next.js, Redux, and building maintainable UI systems.
+
+## Skills
+React · Next.js · Redux · JavaScript (ES6+) · HTML5 · CSS3 · Tailwind · Bootstrap · REST APIs · Git
+
+## Pinned Projects
+- **NextJS-Ecommerce** — production-style eCommerce frontend with cart and checkout flows.  
+- **React-Dashboard** — admin analytics + charts + protected routes.  
+- **Portfolio** — SEO-ready Next.js portfolio.  
+- **Realtime-Chat** — real-time chat using Firebase.
+
+---
+
+## Contact
+Email: mohammadasif948@gmail.com · LinkedIn: linkedin.com/in/mohd-ashif-783567151
